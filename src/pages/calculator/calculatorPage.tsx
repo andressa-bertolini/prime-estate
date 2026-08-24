@@ -122,11 +122,11 @@ const Calculator = () => {
                         <button onClick={calculatePurchasingPower} className="button">
                             Calculate
                         </button>
-                        <div className={styles.calculatorResult}>
+                        <div className={`${styles.calculatorResult} ${styles.power}`}>
                             {purchasingPower && (
                             <>
-                                <p className="calculator-result__title">Your purchasing power is</p>
-                                <p className="calculator-result__value">{purchasingPower}</p>
+                                <p className={styles.resultTitle}>Your purchasing power is</p>
+                                <p className={styles.resultValue}>{purchasingPower}</p>
                             </>
                             )}
                         </div>
@@ -148,13 +148,13 @@ const Calculator = () => {
                                 value={property}
                             />
                             <button className="button" onClick={calculatePropertyConditions}>Calculate</button>
-                            <div className="calculator-result-value">
+                            <div className={`${styles.calculatorResult} ${styles.property}`}>
                                 {downPayment && requiredIncome && (
                                 <>
-                                    <p className="calculator-result__title">Your income needs to be</p>
-                                    <p className="calculator-result__value">{requiredIncome}</p>
-                                    <p className="calculator-result__title">Your down payment needs to be</p>
-                                    <p className="calculator-result__value">{downPayment}</p>
+                                    <p className={styles.resultTitle}>Your income needs to be</p>
+                                    <p className={styles.resultValue}>{requiredIncome}</p>
+                                    <p className={styles.resultTitle}>Your down payment needs to be</p>
+                                    <p className={styles.resultValue}>{downPayment}</p>
                                 </>
                                 )}
                             </div>
