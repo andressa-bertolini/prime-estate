@@ -20,29 +20,11 @@
     width: 100%;
 }
 
+.office-img {
+  width: 800px;
+}
 
-  .grid .full-background-cta {
+.grid .full-background-cta {
     margin: 0;
     padding: 30px;
-  }
-
-  .grid .home-about__topics {
-    display: block;
-    text-align: center;
-    background-color: #1296a9;
-    color: white;
-    margin-top: 0;
-    padding-top: 40px;
-  }
-
-  .grid .home-about__topics div{
-    margin-bottom: 50px;
-  }
-
-  .grid .home-about__topics h4{
-    margin-top: 0;
-  }
-
-  .office-img {
-    width: 800px;
-  }
+}

@@ -41,8 +41,8 @@ const Navigation = () => {
     return(
         <nav ref={navRef} className={`${styles.nav} container ${isHomeTop ? "nav-home-top" : ""}`}>
             <NavLink to="/" style={{padding: 0}}><img src={Logo} className={styles.logo} alt="Logo"/></NavLink>
-            <div className={`${navOpen == true ? "open":""} ${styles.mobileNav}`}>
-                <div className="nav-left" onClick={() => setNavOpen(false)}>
+            <div className={`${navOpen == true ? styles.open : ""} ${styles.mobileNav}`}>
+                <div className={styles.left} onClick={() => setNavOpen(false)}>
                     <NavLink to="/properties?purpose=rent"><strong>Rent</strong></NavLink>
                     <NavLink to="/properties?purpose=sale"><strong>Buy</strong></NavLink> 
                     <NavLink to="/properties">
@@ -50,7 +50,7 @@ const Navigation = () => {
                         <SearchIcon className="search-icon"/>
                     </NavLink>
                 </div>              
-                <div className="nav-right" onClick={() => setNavOpen(false)}>
+                <div className={styles.right} onClick={() => setNavOpen(false)}>
                     <NavLink to="/calculator">
                         Calculator
                         <CalculateOutlinedIcon className="search-icon"/>

@@ -4,7 +4,9 @@ import IconBulb from '@/assets/icons/IconBulb';
 import styles from "./AboutTopics.module.css";
 
 type AboutTopicsProps = {
-    iconsColor?: "white";
+    contentColor?: string;
+    backgroundColor?: string;
+    variant?: string;
 };
 
 const topics = [
@@ -26,17 +28,17 @@ const topics = [
     }
 ];
 
-const AboutTopics = ({ iconsColor }: AboutTopicsProps) => {
+const AboutTopics = ({ contentColor, backgroundColor, variant }: AboutTopicsProps) => {
   return(
-    <div className={styles.aboutTopics}>
+    <div className={`${styles.aboutTopics} ${variant === 'compact' ? styles.compact : ''}`} style={{backgroundColor: backgroundColor ? backgroundColor : ''}}>
         {topics.map((topic) => {
             const Icon = topic.icon;
 
             return (
                 <div key={topic.title}>
-                    <Icon color={iconsColor === 'white' ? 'white' : undefined} />
-                    <h4>{topic.title}</h4>
-                    <p>{topic.description}</p>
+                    <Icon color={contentColor === 'white' ? 'white' : ''} />
+                    <h4 style={{color: contentColor === 'white' ? 'white' : ''}}>{topic.title}</h4>
+                    <p style={{color: contentColor === 'white' ? 'white' : ''}}>{topic.description}</p>
                 </div>
             );
         })}

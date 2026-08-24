@@ -46,3 +46,8 @@
 .fullBackgroundCTA a:hover{
     background-color: rgba(255, 255, 255, 0.3);
 }
+
+.fullBackgroundCTA.compact {
+    margin: 0;
+    padding: 30px;
+}

@@ -24,3 +24,18 @@
     margin-top: 10px;
     padding: 0 20px;
 }
+
+.aboutTopics.compact {
+    display: block;
+    text-align: center;
+    margin-top: 0;
+    padding-top: 40px;
+}
+
+.aboutTopics.compact div {
+    margin-bottom: 50px;
+}
+
+.aboutTopics.compact h4 {
+    margin-top: 0;
+}

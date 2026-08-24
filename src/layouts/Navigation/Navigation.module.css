@@ -44,8 +44,8 @@
 }
 
 @media(max-width: 768px){
-  .nav .nav-left a,
-  .nav .nav-right a {
+  .left a,
+  .right a {
     width: 100%;
     display: block;
     padding: 10px 24px !important;
@@ -53,7 +53,7 @@
 }
 
 @media(min-width: 769px){
-  .nav .nav-left {
+  .left {
     display: flex;
     align-items: center;
   }
