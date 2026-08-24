@@ -25,7 +25,7 @@ main {
     padding-right: 24px;
 }
 
-.propertyBadge {
+.badge {
     background-color: #1296a9;
     color: white;
     font-weight: bold;
@@ -151,8 +151,7 @@ input[type="range"]::-moz-range-thumb {
     border: 1px solid #8d8c8c;
 }
   
-.calculator__grid label span,
-.property-page__contact label span{
+.calculator__grid label span{
     margin-bottom: 10px;
     display: block;
 }

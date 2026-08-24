@@ -13,7 +13,7 @@ const PropertyItem = ({ property, itemsPerRow = 4 }: { property: Property, items
     return (
         <NavLink to={`/property/${property.id}`} className={styles.propertyItem} style={{ "--items-per-row": itemsPerRow } as React.CSSProperties}>
             <img src={property.featuredImage} className={styles.propertyCover} alt={property.title}/>
-            <span className={`${styles.propertyBadge} propertyBadge`}>
+            <span className={`${styles.propertyBadge} badge`}>
                 {property.purpose === 'rent' ? 'For Rent' : ''}
                 {property.purpose === 'sale' ? 'For Sale' : ''}
             </span>

@@ -18,9 +18,7 @@ const RelatedProperties = () => {
 
     const { data: allProperties = [], isPending } = useQuery({
         queryKey: ["properties", currentProperty?.purpose],
-        queryFn: () => {
-            fetchProperties({ purpose: currentProperty?.purpose || "rent" });
-        },
+        queryFn: () => fetchProperties({ purpose: currentProperty?.purpose || "rent" }),
         enabled: !!currentProperty,
         staleTime: 1000 * 60 * 30,
     });

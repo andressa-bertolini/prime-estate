@@ -307,7 +307,7 @@ const Search = ({ variant, onSearch }: SearchProps) => {
                                         }
                                     }}
                                 />
-                                <p>
+                                <p className={styles.sliderLabel}>
                                     from&nbsp;
                                     <strong>${safePriceMin.toLocaleString('en-US')}</strong>&nbsp;
                                     to&nbsp;
@@ -317,7 +317,7 @@ const Search = ({ variant, onSearch }: SearchProps) => {
                         </label>
                     </div>
                     {variant === 'sidebar' ? (
-                        <div className="extraFilters">
+                        <div className={styles.extraFilters}>
                             <label>
                                 <span>Bedrooms</span>
                                 <Stack direction="row" spacing={1}>
@@ -332,10 +332,12 @@ const Search = ({ variant, onSearch }: SearchProps) => {
                                             sx={{
                                                 backgroundColor: safeBeds === num ? '#1296a9' : 'white',
                                                 color: safeBeds === num ? 'white' : 'black',
+                                                borderColor: 'white',
                                                 '&:hover': {
                                                   backgroundColor: safeBeds === num
                                                     ? '#1296a9'
                                                     : '#dedede',
+                                                  borderColor: 'white',
                                                 },
                                             }}
                                         />
@@ -355,10 +357,12 @@ const Search = ({ variant, onSearch }: SearchProps) => {
                                             sx={{
                                                 backgroundColor: safeBaths === num ? '#1296a9' : 'white',
                                                 color: safeBaths === num ? 'white' : 'black',
+                                                borderColor: 'white',
                                                 '&:hover': {
                                                   backgroundColor: safeBaths === num
                                                     ? '#1296a9'
                                                     : '#dedede',
+                                                  borderColor: 'white',
                                                 },
                                             }}
                                         />

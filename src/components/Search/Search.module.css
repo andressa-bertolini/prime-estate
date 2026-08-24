@@ -58,3 +58,7 @@
 .customSlider :global(.MuiSlider-rail) {
     background-color: #7c7b7b;
 }
+
+.sliderLabel {
+    margin-top: 0;
+}

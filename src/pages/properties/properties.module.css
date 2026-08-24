@@ -109,7 +109,7 @@
     padding: 4px 10px;
 }
 
-.viewButton img {
+.viewButton svg {
   padding-right: 5px;
   vertical-align: -7px;
 }
@@ -119,7 +119,7 @@
     margin-right: 5px;
 }
 
-.listPropertiesNav button.disabled{
+.listPropertiesNav .disabled{
     opacity: 0.5;
     cursor: default;
 }
@@ -148,14 +148,14 @@
     }
 }
 
-.list-properties__orderby {
+.orderBy {
     display: flex;
     align-items: center;
     justify-content: center;
 }
   
 @media (max-width: 767px) {
-    .list-properties__orderby > span{
+    .orderBy > span{
         display: none;
     }
 }

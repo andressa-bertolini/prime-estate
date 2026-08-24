@@ -198,14 +198,14 @@ const Properties = () => {
                 <div className={styles.listPropertiesNav}>
                   <div>
                     <button 
-                      className={`${styles.viewButton} ${viewMode === "list" ? "disabled" : ""}`}
+                      className={`${styles.viewButton} ${viewMode === "list" ? styles.disabled : ""}`}
                       onClick={() => handleViewModeChange("list")}
                     >
                       <IconList color="#ffffff" />
                       List 
                     </button>
                     <button 
-                      className={`${styles.viewButton} ${viewMode === "map" ? "disabled" : ""}`}
+                      className={`${styles.viewButton} ${viewMode === "map" ? styles.disabled : ""}`}
                       onClick={() => handleViewModeChange("map")}
                     >
                       <IconMap color="#ffffff"/>
@@ -213,7 +213,7 @@ const Properties = () => {
                     </button>
                   </div>
                   
-                  {viewMode === "list" && <div className="list-properties__orderby">
+                  {viewMode === "list" && <div className={styles.orderBy}>
                     <span>Order by</span> 
                     <Autocomplete
                       options={options}
