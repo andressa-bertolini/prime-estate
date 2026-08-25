@@ -1,0 +1,10 @@
+node_modules
+dist
+coverage
+public
+*.ts
+*.tsx
+*.js
+*.json
+*.html
+*.md

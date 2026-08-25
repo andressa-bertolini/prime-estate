@@ -1,17 +1,17 @@
-.propertiesPage, 
+.propertiesPage,
 .propertiesPageGrid {
     min-height: calc(100vh - 78px);
 }
 
-@media(min-width: 1000px) {
-  .propertiesPageGrid {
-      display: grid;
-      grid-template-columns: 1fr 3fr;
-  }
+@media (min-width: 1000px) {
+    .propertiesPageGrid {
+        display: grid;
+        grid-template-columns: 1fr 3fr;
+    }
 }
 
 .filtersToggle {
-    display: none; 
+    display: none;
     color: #000;
     width: 100%;
     padding: 10px 20px;
@@ -19,9 +19,8 @@
     background-color: #f0f0f0;
 }
 
-
 .filtersToggle a {
-    color: #000000
+    color: #000000;
 }
 
 @media (max-width: 767px) {
@@ -58,19 +57,19 @@
 
 @media (max-width: 767px) {
     .searchProperties {
-      position: static;
+        position: static;
     }
 }
-  
+
 .searchProperties .choice-chips {
     margin-bottom: 20px;
 }
-  
+
 .searchProperties label > span {
     margin-bottom: 5px;
     display: block;
 }
-  
+
 .searchProperties .custom-select {
     width: 100%;
     margin-bottom: 20px;
@@ -110,8 +109,8 @@
 }
 
 .viewButton svg {
-  padding-right: 5px;
-  vertical-align: -7px;
+    padding-right: 5px;
+    vertical-align: -7px;
 }
 
 .listPropertiesNav span {
@@ -119,7 +118,7 @@
     margin-right: 5px;
 }
 
-.listPropertiesNav .disabled{
+.listPropertiesNav .disabled {
     opacity: 0.5;
     cursor: default;
 }
@@ -153,9 +152,9 @@
     align-items: center;
     justify-content: center;
 }
-  
+
 @media (max-width: 767px) {
-    .orderBy > span{
+    .orderBy > span {
         display: none;
     }
 }

@@ -4,9 +4,9 @@
     margin-top: 40px;
 }
 
-@media(min-width: 768px){
+@media (min-width: 768px) {
     .aboutTopics {
-      display: grid;
+        display: grid;
     }
 }
 

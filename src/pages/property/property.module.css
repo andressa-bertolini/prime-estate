@@ -1,85 +1,84 @@
 .propertyBadge {
-     margin-top: 20px;
+    margin-top: 20px;
 }
 
 @media (min-width: 768px) {
     .propertyContent {
-      display: grid;
-      grid-template-columns: 2fr 1fr;
+        display: grid;
+        grid-template-columns: 2fr 1fr;
     }
-  }
+}
 
-  @media (min-width: 768px) {
+@media (min-width: 768px) {
     .propertyContentGrid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
     }
-  }
-  
-  .propertyPage {
-    padding: 0 40px;
-  }
+}
 
-  .price {
+.propertyPage {
+    padding: 0 40px;
+}
+
+.price {
     font-size: 40px;
     margin: 0;
-  }
+}
 
-  .features {
+.features {
     margin-top: 0;
-  }
+}
 
-  .features span {
+.features span {
     margin-right: 10px;
-  }
+}
 
-  .features svg {
+.features svg {
     vertical-align: -1px;
     margin-right: 3px;
-  }
-  
-  .amenities {
+}
+
+.amenities {
     display: flex;
     flex-wrap: wrap;
-  }
-  
-  .amenities > li {
+}
+
+.amenities > li {
     width: 50%;
     margin-bottom: 10px;
     font-size: 15px;
-  }
-  
-  .amenities,
-  .amenities ul {
+}
+
+.amenities,
+.amenities ul {
     list-style-type: none;
     padding: 0;
-  }
-  
-  .amenities ul {
+}
+
+.amenities ul {
     margin-bottom: 10px;
-  }
-  
-  .amenities li ul li{
+}
+
+.amenities li ul li {
     display: inline-grid;
     margin: 0 3px 3px 0;
     padding: 3px 7px;
     font-size: 12px;
     background-color: #ccc;
     border-radius: 50px;
-  }
+}
 
-
-  @media(min-width: 769px){
+@media (min-width: 769px) {
     .map {
-      padding: 24px;
+        padding: 24px;
     }
-  }
+}
 
-  .description{
+.description {
     padding-right: 50px;
-  }
+}
 
-  .slide {
+.slide {
     width: 100%;
     height: 400px;
     object-fit: cover;
@@ -87,62 +86,62 @@
 
 .propertyPage :global(.swiper-button-next),
 .propertyPage :global(.swiper-button-prev) {
-  color: #fff;
-  width: 44px;
-  height: 44px;
-  background: rgba(0, 0, 0, 0.4);
-  border-radius: 50%;
+    color: #fff;
+    width: 44px;
+    height: 44px;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 50%;
 }
 
 .propertyPage :global(.swiper-button-next)::after,
 .propertyPage :global(.swiper-button-prev)::after {
-  font-size: 20px;
-  font-weight: bold;
+    font-size: 20px;
+    font-weight: bold;
 }
 
-.contact{
+.contact {
     margin-top: 20px;
     background-color: #fff;
 }
 
-.contact label span{
+.contact label span {
     margin-bottom: 10px;
     display: block;
 }
 
 .contactWrapper {
-  border: 1px solid #ccc;
-  padding: 15px;
-  padding-bottom: 30px;
-  background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 15px;
+    padding-bottom: 30px;
+    background-color: #f0f0f0;
 }
 
-.contact img{
-  width: 120px;
+.contact img {
+    width: 120px;
 }
 
-.contact input{
-  padding-left: 20px;
+.contact input {
+    padding-left: 20px;
 }
 
 .contactForm span {
-  margin-bottom: 10px;
-  display: block;
+    margin-bottom: 10px;
+    display: block;
 }
 
 .errorMessage {
-  color: red;
-  margin-top: -15px;
-  font-size: 14px;
+    color: red;
+    margin-top: -15px;
+    font-size: 14px;
 }
 
 .successTitle {
-  color: green;
-  font-size: 30px;
+    color: green;
+    font-size: 30px;
 }
 
 .check-icon {
-  width: 30px;
-  vertical-align: -3px;
-  margin-right: 5px;
+    width: 30px;
+    vertical-align: -3px;
+    margin-right: 5px;
 }

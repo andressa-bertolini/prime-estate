@@ -9,23 +9,23 @@
     align-items: center;
 }
 
-@media(max-width: 1000px){
+@media (max-width: 1000px) {
     .footer {
-      grid-template-columns: 1fr 1fr 1fr;
+        grid-template-columns: 1fr 1fr 1fr;
     }
 }
-  
+
 .footer a {
     color: #fff;
     text-decoration: none;
     font-size: 14px;
     font-weight: 600;
 }
-  
+
 .footer a:hover {
     text-decoration: underline;
 }
-  
+
 .footer nav a {
     display: block;
 }

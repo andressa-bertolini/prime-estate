@@ -1,26 +1,26 @@
-@media(min-width: 769px){
-  .calculatorGrid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-  }
+@media (min-width: 769px) {
+    .calculatorGrid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
 }
 
 .calculatorContainer {
-    background-image: url('@/assets/images/savings.jpg');
+    background-image: url("@/assets/images/savings.jpg");
     padding: 40px 0;
     margin: 0 24px;
     background-size: cover;
     background-position: center center;
     position: relative;
 }
-  
-@media(max-width: 768px){
+
+@media (max-width: 768px) {
     .calculatorContainer {
-      padding: 24px 0;
+        padding: 24px 0;
     }
 }
-  
-.calculatorContainer .customInput{
+
+.calculatorContainer .customInput {
     padding: 0;
 }
 
@@ -41,60 +41,59 @@
     margin: 0 auto;
     background-color: rgba(255, 255, 255, 0.9);
     padding: 24px;
-    box-shadow: 0px 0px 8px 0px rgba(0,0,0,40%);
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 40%);
     position: relative;
     z-index: 1;
     box-sizing: border-box;
 }
 
-
-@media(max-width: 1000px){
-  .calculatorContainer .calculator {
-    max-width: 768px;
-  }
+@media (max-width: 1000px) {
+    .calculatorContainer .calculator {
+        max-width: 768px;
+    }
 }
 
-@media(max-width: 768px){
-  .calculatorContainer .calculator h1 {
-    font-size: 20px;
-  }
+@media (max-width: 768px) {
+    .calculatorContainer .calculator h1 {
+        font-size: 20px;
+    }
 }
 
 .calculatorContainer .calculator h1 {
-  margin-top: 0;
-  margin-bottom: 15px;
-  text-align: center;
-  color: #1296a9;
-  text-transform: uppercase;
-  font-size: 24px;
-  font-family: "Lexend", sans-serif;
-  font-weight: normal;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-align: center;
+    color: #1296a9;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-family: "Lexend", sans-serif;
+    font-weight: normal;
 }
 
 .calculatorResult {
-  height: 95px;
-  padding: 20px 0 10px;
-  box-sizing: border-box;
-  padding: 20px 0 10px;
-  box-sizing: border-box;
+    height: 95px;
+    padding: 20px 0 10px;
+    box-sizing: border-box;
+    padding: 20px 0 10px;
+    box-sizing: border-box;
 }
 
 .calculatorResult.power {
-  height: 95px;
+    height: 95px;
 }
 
 .calculatorResult.property {
-  height: 161px;
+    height: 161px;
 }
 
 .resultTitle {
-  text-align: center;
-  margin: 0;
-  font-size: 16px;
+    text-align: center;
+    margin: 0;
+    font-size: 16px;
 }
 
 .resultValue {
-  font-size: 30px;
-  text-align: center;
-  margin: 0;
+    font-size: 30px;
+    text-align: center;
+    margin: 0;
 }

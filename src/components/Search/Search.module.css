@@ -4,21 +4,21 @@
     margin-bottom: 5px;
     display: block;
 }
-  
+
 .search.inline label p {
     margin: 0;
     font-size: 14px;
 }
 
-@media(min-width: 1001px){
+@media (min-width: 1001px) {
     .search.inline {
-      margin-bottom: 20px;
+        margin-bottom: 20px;
     }
-  
+
     .search.inline .searchFields {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
     }
 
     .searchFields label {
@@ -26,10 +26,10 @@
         display: block;
     }
 }
-  
-@media(max-width: 1000px){
+
+@media (max-width: 1000px) {
     .search.inline label {
-      margin-bottom: 15px;
+        margin-bottom: 15px;
     }
 }
 
@@ -50,11 +50,11 @@
 .customSlider :global(.MuiSlider-thumb) {
     background-color: #1296a9;
 }
-  
+
 .customSlider :global(.MuiSlider-track) {
     background-color: #1296a9;
 }
-  
+
 .customSlider :global(.MuiSlider-rail) {
     background-color: #7c7b7b;
 }

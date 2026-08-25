@@ -3,11 +3,12 @@ body {
     font-family: "Open Sans", sans-serif;
     padding-top: 70px;
 }
-  
-html, body {
+
+html,
+body {
     height: 100%;
 }
-  
+
 main {
     flex: 1;
     position: relative;
@@ -15,9 +16,9 @@ main {
 }
 
 .App {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 .container {
@@ -43,7 +44,7 @@ main {
     height: 42px;
     border-radius: 20px;
 }
-  
+
 .customInput .MuiOutlinedInput-root {
     border-radius: 20px;
     font-size: 14px;
@@ -53,7 +54,7 @@ main {
 .customInput .MuiInputLabel-root {
     transform: translate(14px, 9px) scale(1);
 }
-  
+
 .customInput .MuiInputLabel-shrink {
     transform: translate(14px, -9px) scale(0.75);
 }
@@ -104,14 +105,18 @@ main {
     border-color: white;
 }
 
-.customInput-alt.MuiAutocomplete-root .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+.customInput-alt.MuiAutocomplete-root
+    .MuiOutlinedInput-root:hover
+    .MuiOutlinedInput-notchedOutline {
     border-color: white;
 }
 
-.customInput-alt.MuiAutocomplete-root .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+.customInput-alt.MuiAutocomplete-root
+    .MuiOutlinedInput-root.Mui-focused
+    .MuiOutlinedInput-notchedOutline {
     border-color: white;
 }
-  
+
 input[type="range"] {
     -webkit-appearance: none;
     background: #8d8c8c;
@@ -122,22 +127,22 @@ input[type="range"] {
     background-repeat: no-repeat;
     width: 100%;
 }
-  
-/* Chrome, Safari, Edge */ 
+
+/* Chrome, Safari, Edge */
 input[type="range"]::-webkit-slider-thumb {
     -webkit-appearance: none;
     width: 15px;
     height: 15px;
-    background-color: #1296a9 ;
+    background-color: #1296a9;
     border-radius: 50%;
 }
-  
+
 /* Firefox */
 input[type="range"]::-moz-range-thumb {
     -webkit-appearance: none;
     width: 15px;
     height: 15px;
-    background-color: #1296a9 ;
+    background-color: #1296a9;
     border: none;
     border-radius: 50%;
 }
@@ -150,8 +155,8 @@ input[type="range"]::-moz-range-thumb {
     box-sizing: border-box;
     border: 1px solid #8d8c8c;
 }
-  
-.calculator__grid label span{
+
+.calculator__grid label span {
     margin-bottom: 10px;
     display: block;
 }

@@ -1,27 +1,30 @@
-
-  @media(max-width: 768px){  
-      .grid {
+@media (max-width: 768px) {
+    .grid {
         display: flex;
         flex-wrap: wrap;
-      }
-      .grid img {order: 1}
-      .grid div {order: 2}
-  }
-
-  @media(min-width: 769px){
-    .grid {
-      display: grid;
-      gap: 20px;
-      grid-template-columns: 3fr 2fr 2fr;
     }
-  }
+    .grid img {
+        order: 1;
+    }
+    .grid div {
+        order: 2;
+    }
+}
+
+@media (min-width: 769px) {
+    .grid {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: 3fr 2fr 2fr;
+    }
+}
 
 .office {
     width: 100%;
 }
 
 .office-img {
-  width: 800px;
+    width: 800px;
 }
 
 .grid .full-background-cta {
