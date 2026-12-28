@@ -139,7 +139,7 @@
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/andressabertolini/prime-estate.git
+git clone https://github.com/andressa-bertolini/prime-estate.git
 cd prime-estate
 ```
 
