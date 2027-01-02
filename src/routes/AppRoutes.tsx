@@ -1,8 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import useScrollToTop from "@/hooks/useScrollToTop";
-
-import Navigation from "@/layouts/Navigation/Navigation";
-import Footer from "@/layouts/Footer/Footer";
+import MainLayout from "@/layouts/MainLayout/MainLayout";
 import Home from "@/pages/home/homePage";
 import PropertiesRoutes from "@/pages/properties/propertiesRoutes";
 import PropertyRoutes from "@/pages/property/propertyRoutes";
@@ -15,18 +13,16 @@ const AppRoutesContent = () => {
 
   return (
     <div className="App">
-      <Navigation />
-      <main>
         <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/properties" element={<PropertiesRoutes />} />
-          <Route path="/property/:id" element={<PropertyRoutes />} />
-          <Route path="/about-us" element={<AboutRoutes />} />
-          <Route path="/realtors" element={<AgentsRoutes />} />
-          <Route path="/calculator" element={<CalculatorRoutes />} />
+          <Route path="/" element={<MainLayout />}>
+            <Route index element={<Home />} />
+            <Route path="/properties" element={<PropertiesRoutes />} />
+            <Route path="/property/:id" element={<PropertyRoutes />} />
+            <Route path="/about-us" element={<AboutRoutes />} />
+            <Route path="/realtors" element={<AgentsRoutes />} />
+            <Route path="/calculator" element={<CalculatorRoutes />} />
+          </Route>
         </Routes>
-      </main>
-      <Footer />
     </div>
   );
 };
